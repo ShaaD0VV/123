@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="202dp"
+            android:layout_marginBottom="16dp"
+            android:scaleType="fitEnd"
+            android:src="@drawable/illustration5"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="60dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="60dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="Text, Audio and\nVideo Chat "
+            android:textColor="#FA5075"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginStart="90dp"/>
+
+        <TextView
+            android:id="@+id/Hi_ac"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="26dp"
+            android:text="Intuitive real life experience on\nmobile. Chat with fellow gamers\n before and after combat for\nfree!"
+            android:textColor="#030303"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="80dp"/>
+        <Button
+            android:id="@+id/create_account_button"
+            android:layout_width="match_parent"
+            android:layout_height="48sp"
+            android:hint="Let's Combat!"
+            android:textColorHint="#FFFFFF"
+            android:backgroundTint="#FF6480"
+            android:layout_marginBottom="16sp"
+            />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="150dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginStart="150dp"
+            >
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_inactive"
+                android:layout_marginEnd="8dp" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_inactive"
+                android:layout_marginEnd="8dp" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_active" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
